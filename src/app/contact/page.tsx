@@ -26,7 +26,7 @@ export default function ContactPage() {
               <FaEnvelope className="text-[#1a5f7a] mt-1 text-xl" />
               <div>
                 <h4 className="font-medium text-gray-800">Email</h4>
-                <p className="text-sm text-gray-600">vesselsais@info.com</p>
+                <p className="text-sm text-gray-600">contact@vesselsais.invalid</p>
               </div>
             </div>
             
