@@ -14,7 +14,7 @@ export default function AdminDashboard() {
   const [activeTab, setActiveTab] = useState('users');
   const [users, setUsers] = useState<AdminUser[]>([]);
   const [config, setConfig] = useState({
-    contactEmail: 'vesselsais@info.com',
+    contactEmail: 'contact@vesselsais.invalid',
     contactPhone: '12345678',
     address: '',
     siteName: 'vesselsais.com'
