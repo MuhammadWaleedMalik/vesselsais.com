@@ -19,7 +19,7 @@ import {
 } from 'lucide-react';
 import { useAuth } from '@/context/AuthContext';
 
-const NavItemWithDropdown = ({ icon: Icon, label, href }) => {
+const NavItemWithDropdown = ({ icon: Icon, label, href }: { icon: React.ElementType; label: string; href: string }) => {
   return (
     <div className="relative group">
       <Link 

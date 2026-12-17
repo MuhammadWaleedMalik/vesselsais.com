@@ -18,7 +18,9 @@ import { AuthProvider } from "@/context/AuthContext";
 import { Toaster } from "react-hot-toast";
 
 export const metadata: Metadata = {
-  title: "Vesselsais - Cruising Earth Clone",
+  icons: {"icon":"/vesselsais.ico"},
+
+  title: "vesselsais",
   description: "A premium website built from scratch.",
 };
 

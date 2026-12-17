@@ -26,7 +26,7 @@ export default function ContactPage() {
               <FaEnvelope className="text-[#1a5f7a] mt-1 text-xl" />
               <div>
                 <h4 className="font-medium text-gray-800">Email</h4>
-                <p className="text-sm text-gray-600">support@vesselsais.com</p>
+                <p className="text-sm text-gray-600">vesselsais@info.com</p>
               </div>
             </div>
             
@@ -34,7 +34,7 @@ export default function ContactPage() {
               <FaPhone className="text-[#1a5f7a] mt-1 text-xl" />
               <div>
                 <h4 className="font-medium text-gray-800">Phone</h4>
-                <p className="text-sm text-gray-600">+1 (555) 123-4567</p>
+                <p className="text-sm text-gray-600">12345678</p>
               </div>
             </div>
           </div>

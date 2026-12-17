@@ -6,16 +6,18 @@ import { useRouter } from 'next/navigation';
 import toast from 'react-hot-toast';
 import { FaUsers, FaCog, FaTrash, FaSave, FaEnvelope, FaPhone, FaMapMarkerAlt } from 'react-icons/fa';
 
+type AdminUser = { _id: string; fullName: string; name: string; email: string; createdAt: string };
+
 export default function AdminDashboard() {
   const { user, loading } = useAuth();
   const router = useRouter();
   const [activeTab, setActiveTab] = useState('users');
-  const [users, setUsers] = useState([]);
+  const [users, setUsers] = useState<AdminUser[]>([]);
   const [config, setConfig] = useState({
-    contactEmail: '',
-    contactPhone: '',
+    contactEmail: 'vesselsais@info.com',
+    contactPhone: '12345678',
     address: '',
-    siteName: 'Vesselsais'
+    siteName: 'vesselsais.com'
   });
 
   useEffect(() => {
@@ -49,7 +51,7 @@ export default function AdminDashboard() {
     }
   };
 
-  const deleteUser = async (id) => {
+  const deleteUser = async (id: string) => {
     if (confirm('Are you sure you want to delete this user?')) {
       const res = await fetch(`/api/admin/users/${id}`, { method: 'DELETE' });
       if (res.ok) {
